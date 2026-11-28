@@ -1,0 +1,20 @@
+{
+  "repos": {
+    "wdpr": { "url": "https://github.com/r74tech/wdpr.git", "branch": "develop", "build": true },
+    "scp-jp-files": { "url": "https://github.com/SCP-JP/files.git", "branch": "main" },
+    "black-highlighter": { "url": "https://github.com/SCP-JP/Black-Highlighter.git", "branch": "gh-pages" }
+  },
+  "localMirrors": {
+    "https://scp-jp.github.io/files/": "vendor/scp-jp-files/",
+    "https://scp-jp.github.io/Black-Highlighter/": "vendor/black-highlighter/"
+  },
+  "site": {
+    "name": "scp-jp",
+    "domain": "scp-jp.wikidot.com",
+    "shellSourceUrl": "https://scp-jp.wikidot.com/scp-173"
+  },
+  "includeRoots": {
+    "scp-jp": "vendor/scp-jp-files"
+  },
+  "port": 8787
+}

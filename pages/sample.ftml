@@ -1,0 +1,49 @@
+---
+title: SCP-XXXX-JP - 査読環境サンプル
+tags: scp jp euclid 自律 _licensebox
+rating: 12
+author: sample-author
+---
+[[>]]
+[[module Rate]]
+[[/>]]
+
+[[module CSS]]
+.sample-box { border: 2px dashed #990011; padding: 0.5em 1em; }
+.sample-box.jp { background: #fff3f3; }
+[[/module]]
+
+**アイテム番号:** SCP-XXXX-JP
+
+**オブジェクトクラス:** Euclid
+
+**特別収容プロトコル:** これは wdpr + SCP-JP テーマの表示確認用サンプルです。[[footnote]]脚注のテスト。[[/footnote]]
+
+[[div class="sample-box jp"]]
+class 付き div（module CSS の適用確認）
+[[/div]]
+
+[[tabview]]
+[[tab タブ1]]
+タブ1の内容
+[[/tab]]
+[[tab タブ2]]
+タブ2の内容
+[[/tab]]
+[[/tabview]]
+
+[[collapsible show="+ 記録を開く" hide="- 記録を閉じる"]]
+折り畳みの中身
+[[/collapsible]]
+
+++ ListPages（pages/ 内のローカルページを対象）
+
+[[module ListPages category="_default" tags="+scp" order="rating desc" limit="5" separate="no" prependLine="||~ ページ ||~ 評価 ||~ 作成者 ||"]]
+|| %%title_linked%% || %%rating%% || %%created_by%% ||
+[[/module]]
+
+[[html]]
+<div style="font-family:monospace;padding:4px;border:1px solid #888">[[html]] ブロック（iframe）</div>
+[[/html]]
+
+[[footnoteblock]]

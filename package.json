@@ -1,0 +1,15 @@
+{
+  "name": "ftml-local-preview",
+  "private": true,
+  "type": "module",
+  "description": "Wikidot (SCP-JP) markup local review environment: wdpr render + SCP-JP themes + Playwright",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "serve": "node scripts/serve.mjs",
+    "shot": "node scripts/shot.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "playwright": "1.56.1"
+  }
+}

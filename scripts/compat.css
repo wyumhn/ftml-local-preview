@@ -1,0 +1,6 @@
+/* Local-preview-only fixes for known wdpr vs Wikidot differences.
+ * Everything here hides an artifact of the preview, never a real page bug. */
+
+/* wdpr drops inline style on [[embed]]; Wikidot keeps style="display: none" on the
+ * :scp-jp:component:interwiki-style iframes, so they are invisible on the live site. */
+iframe[src*="local--code/nav:interwiki"] { display: none !important; }

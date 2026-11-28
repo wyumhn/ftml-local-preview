@@ -1,0 +1,13 @@
+node_modules/
+vendor/
+.cache/
+out/
+manual/
+
+# 原稿は公開しない（サンプルだけ残す）
+pages/*
+!pages/sample.ftml
+!pages/sample-bhl.ftml
+
+# リポジトリと無関係なローカルファイル
+/*.html
