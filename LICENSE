@@ -22,11 +22,6 @@ SOFTWARE.
 
 ---
 
-This license applies to the files in this repository except where noted
-below. See the "ライセンス" section of README.md for details.
-
-- pages/sample.ftml, pages/sample-bhl.ftml: CC BY-SA 3.0
-  (https://creativecommons.org/licenses/by-sa/3.0/)
-- Third-party code and data fetched into vendor/ and .cache/ by
-  `npm run sync` are not part of this repository and remain under their
-  own licenses.
+Third-party code and data fetched into vendor/ and .cache/ by
+`npm run sync` are not part of this repository and remain under their
+own licenses. See the "ライセンス" section of README.md for details.

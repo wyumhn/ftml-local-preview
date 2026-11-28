@@ -183,16 +183,10 @@ ftml-local-preview/
 
 ### このリポジトリ
 
-このリポジトリのコードとドキュメントは、下の「例外」を除き [MIT License](LICENSE) で公開しています。
-対象は `scripts/`、`config.json`、`package.json`、`README.md`、`CLAUDE.md`、`.claude/launch.json` などです。
+このリポジトリに含まれるファイル（`scripts/`、`pages/sample.ftml`、`pages/sample-bhl.ftml`、設定ファイル、
+ドキュメントなど）は、すべて [MIT License](LICENSE) で公開しています。
 
-### 例外（MIT ではないもの）
-
-| 対象 | ライセンス | 理由 |
-|---|---|---|
-| `pages/sample.ftml`、`pages/sample-bhl.ftml` | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja) | SCP 財団の記事の書式に沿った原稿のため、SCP 財団の作品と同じライセンスにしています |
-
-`pages/` に置いた原稿やレンダリング結果（`out/`）は、原稿の作者とそのライセンスに従います。
+ただし、各自が `pages/` に置いた原稿やレンダリング結果（`out/`）は、原稿の作者とそのライセンスに従います。
 SCP-JP に投稿する記事は、原則として CC BY-SA 3.0 になります。
 
 ### このリポジトリに含めていないもの
