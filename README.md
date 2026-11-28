@@ -179,14 +179,40 @@ ftml-local-preview/
 書いてあります。ホバーやクリック順など操作が要る確認は、`.claude/launch.json` の `preview` 設定でサーバーを
 起動してブラウザペインで行います。
 
-## ライセンスとクレジット
+## ライセンス
 
-このリポジトリには上流のコードやデータを含めていません。`npm run sync` で各自の環境に取得します。
-取得したものには、それぞれのライセンスが適用されます。
+### このリポジトリ
 
-- [wdpr](https://github.com/r74tech/wdpr): GNU AGPL v3（`vendor/wdpr/LICENSE` を参照）
-- [SCP-JP/files](https://github.com/SCP-JP/files)、[SCP-JP/Black-Highlighter](https://github.com/SCP-JP/Black-Highlighter):
-  各リポジトリのライセンスを参照
-- SCP 財団の作品（SCP-JP 上の記事や画像など）は、原則として [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja) です。
+このリポジトリのコードとドキュメントは、下の「例外」を除き [MIT License](LICENSE) で公開しています。
+対象は `scripts/`、`config.json`、`package.json`、`README.md`、`CLAUDE.md`、`.claude/launch.json` などです。
+
+### 例外（MIT ではないもの）
+
+| 対象 | ライセンス | 理由 |
+|---|---|---|
+| `pages/sample.ftml`、`pages/sample-bhl.ftml` | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja) | SCP 財団の記事の書式に沿った原稿のため、SCP 財団の作品と同じライセンスにしています |
+
+`pages/` に置いた原稿やレンダリング結果（`out/`）は、原稿の作者とそのライセンスに従います。
+SCP-JP に投稿する記事は、原則として CC BY-SA 3.0 になります。
+
+### このリポジトリに含めていないもの
+
+次のものは `npm run sync` やサーバーの実行時に各自の環境へ取得するだけで、このリポジトリには含めていません
+（`vendor/` と `.cache/` は git 管理外です）。MIT の対象外で、それぞれのライセンスや利用規約に従います。
+
+| 取得元 | 保存先 | ライセンス |
+|---|---|---|
+| [r74tech/wdpr](https://github.com/r74tech/wdpr) | `vendor/wdpr/` | GNU AGPL v3（ftml〈AGPL v3〉や Wikidot Text_Wiki〈LGPL v2.1〉由来の部分を含む。`vendor/wdpr/LICENSE` と `THIRD-PARTY-LICENSES.md` を参照） |
+| [SCP-JP/files](https://github.com/SCP-JP/files) | `vendor/scp-jp-files/` | リポジトリにライセンスファイルなし。SCP-JP サイト上のテーマ・コンポーネントとして、SCP-JP のライセンス規約に従います |
+| [SCP-JP/Black-Highlighter](https://github.com/SCP-JP/Black-Highlighter) | `vendor/black-highlighter/` | 同上 |
+| SCP-JP の実サイト（外枠・サイト共通 CSS） | `.cache/` | SCP-JP のライセンス規約（原則 CC BY-SA 3.0） |
+| Wikidot の基盤 CSS・フォント等（cloudfront ほか） | `.cache/ext/` | 各提供元の規約 |
+
+### 利用・再配布するときの注意
+
+- このツールのコードは wdpr を実行時に読み込むだけで、wdpr のコードを含んでいません。MIT はこのリポジトリのコードにだけ適用されます。
+- `vendor/` や `.cache/` を含めて配布する場合や、このツールをサーバーとして**他人に公開する**場合は、wdpr の
+  AGPL v3（ソースコードの提供義務など）や、SCP-JP のコンテンツの CC BY-SA 3.0（帰属表示・同一ライセンス）にも従う必要があります。
+- 個人の PC でローカルの査読に使う限りは、上の義務は問題になりにくい想定です。
 
 本ツールは SCP-JP 公式のものではありません。

@@ -1,6 +1,7 @@
 {
   "name": "ftml-local-preview",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Wikidot (SCP-JP) markup local review environment: wdpr render + SCP-JP themes + Playwright",
   "scripts": {
