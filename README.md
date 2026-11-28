@@ -51,7 +51,7 @@ npm run sync
 | `pages/scp-xxxx-jp.ftml` | `http://localhost:8787/scp-xxxx-jp` |
 | `pages/component/foo.ftml` | `http://localhost:8787/component:foo` |
 
-先頭に front matter を書くと、タイトル・タグ・評価などを設定できます（どれも省略可）。
+先頭に front matter を書くと、タイトル・タグ・評価などを設定できます。
 タグは `[[iftags]]` と ListPages の判定に使われます。
 
 ```
@@ -66,7 +66,6 @@ created_at: 2026-01-01
 ```
 
 リポジトリには `pages/sample.ftml`（Sigma-9）と `pages/sample-bhl.ftml`（Black Highlighter）を同梱しています。
-それ以外の `pages/` の中身は `.gitignore` で除外しているので、未公開の原稿を誤ってコミットする心配はありません。
 
 ### 2. ブラウザで見る
 
@@ -74,12 +73,10 @@ created_at: 2026-01-01
 npm run serve
 ```
 
-`http://localhost:8787/` にページ一覧が出ます。原稿を保存すると、ブラウザが自動で再読込します
-（`scripts/` を変更したときはサーバーを再起動してください）。
+`http://localhost:8787/` にページ一覧が出ます。原稿を保存すると、ブラウザが自動で再読込します。
 
 テーマは、本文に `[[include :scp-jp:theme:black-highlighter-theme]]` と書くか、URL に
 `?theme=black-highlighter-theme` を付けて切り替えます。`vendor/scp-jp-files/theme/` にある名前ならどれでも指定できます。
-サイト既定の Sigma-9 は、実サイトと同じく常に読み込まれます。
 
 ### 3. スクリーンショットと動作チェック
 
@@ -145,14 +142,14 @@ ftml-local-preview/
 ├── pages/               原稿（sample 以外は git 管理外）
 ├── scripts/
 │   ├── sync.mjs         上流の取得・wdpr のビルド・外枠の取得
-│   ├── serve.mjs        プレビューサーバー（既定 8787 番）
+│   ├── serve.mjs        プレビューサーバー
 │   ├── shot.mjs         スクリーンショットと動作チェック
 │   ├── compat.css       プレビュー特有の差異を隠す CSS
 │   ├── i18n/ja.json     wdpr の既定文言の日本語訳
 │   └── lib/             レンダリング、外部リソースの中継など
-├── vendor/              上流のミラー（sync で生成、git 管理外）
-├── .cache/              外部リソースのキャッシュ（git 管理外）
-└── out/                 shot の出力（git 管理外）
+├── vendor/              上流のミラー（sync で生成）
+├── .cache/              外部リソースのキャッシュ
+└── out/                 shot の出力
 ```
 
 ## 仕組み
@@ -166,7 +163,7 @@ ftml-local-preview/
   `scp-jp.github.io/files` と `scp-jp.github.io/Black-Highlighter` は `vendor/` から返し、
   それ以外（cloudfront 上の Wikidot の基盤 CSS、フォント等）は初回に取得して `.cache/ext/` に保存します。
 - `scripts/compat.css`: プレビュー特有の差異だけを隠す CSS です。
-- `scripts/i18n/ja.json`: 「目次」「脚注」など、wdpr の既定文言の日本語訳です（必要に応じて追記してください）。
+- `scripts/i18n/ja.json`: 「目次」「脚注」など、wdpr の既定文言の日本語訳です。
 
 ## 既知の差異（実環境で必ず確認すること）
 
